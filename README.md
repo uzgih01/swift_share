@@ -35,6 +35,10 @@ npm run build
 npm start
 ```
 
+## Deployment
+
+Live demo: https://swift-share-7dn5.onrender.com/
+
 ## Notes
 
 - No file size limit enforced in code — browser memory is the practical ceiling for very large files
